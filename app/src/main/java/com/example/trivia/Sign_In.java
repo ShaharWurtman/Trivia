@@ -70,8 +70,8 @@ public class Sign_In extends AppCompatActivity {
 
             }
                 if (isOn){
-                    editor.putString("email", Email.getText().toString());
-                    editor.putString("password", Password.getText().toString());
+                    editor.putString("Email", Email.getText().toString());
+                    editor.putString("Password", Password.getText().toString());
                     editor.apply();
                 }
 

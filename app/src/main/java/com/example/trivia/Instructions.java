@@ -1,6 +1,8 @@
 package com.example.trivia;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.widget.Button;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -30,4 +32,3 @@ public class Instructions extends AppCompatActivity {
 
 
     }
-}
